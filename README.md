@@ -20,10 +20,10 @@ The default settings are defined in `param.txt`. Command-line arguments override
 **Run the training commands from the `code_pretrain` directory**
 ### Pre-training Command
 ```bash
-python train.py train --path_key PT --target MAEsc --gpu_idx 0 --net_idx CNT_M60 --model convnext_tiny
+python train.py train --path_key PT --target MAEsc --gpu_idx 0 --net_idx CNT_M60 --model convnext_tiny --mask 0.6
 ```
 ### Notes
 The default settings are defined in `param.txt`. Command-line arguments override the corresponding values in `param.txt`.
-- Mask ratio: `0.2` / `0.4` / `0.6` / `0.8`
+- mask: `0.2` / `0.4` / `0.6` / `0.8` means mask ratio
 ### Outputs
 - Encoder checkpoint: `../model/PT_Encoder/<net_idx>/`
