@@ -1,0 +1,35 @@
+########## spec_config ##########
+
+### default
+model = None
+net_idx = None
+path_key = None
+path_img = '../data/RSPECT/'
+target = 'PT'
+
+### data
+dim = 3
+
+### Task based model design
+mask = 0.6
+densify_norm = 'ln'
+pre_norm = True
+
+########## common_config ##########
+gpu_idx = 0
+mode = 'train'
+start_epoch = 1
+train_bs = 64
+num_workers = 4
+
+win = 'win'
+win_v = [-250, 450]
+
+in_s = 384
+
+lr = 0.0001
+wd = 0.04
+wde = 0.2
+wp_ep = 40
+ep = 300
+clip = 5
