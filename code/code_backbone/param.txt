@@ -1,0 +1,35 @@
+########## spec_config ##########
+### default
+model = None
+net_idx = None
+path_key = None
+path_img = '../data/RSPECT/'
+
+target = 'CNP'
+train_skip = 0.5
+
+### data
+dim = 3
+label_length = 2
+
+########## common_config ##########
+gpu_idx = 0
+mode = 'train'
+pre_train = True
+
+epoch = 60
+start_epoch = 1
+gap_epoch = 60
+gap_val = 5
+
+train_bs = 128
+num_workers = 4
+val_bs = 1
+test_num_workers = 4
+
+win = 'win'
+win_v = [-250, 450]
+
+in_s = 384
+wd = 0.001
+lr = 0.00002
