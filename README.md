@@ -78,4 +78,4 @@ The default settings are defined in `param.txt`. Command-line arguments override
 [**RadFusion**] Zhou, Y. et al. RadFusion: benchmarking performance and fairness for multimodal pulmonary embolism detection from CT and EHR. Preprint at https://arxiv.org/abs/2111.11665 (2021).  
 [**Backbone**] Liu, Z. et al. A ConvNet for the 2020s. In Proc. IEEE/CVF Conference on Computer Vision and Pattern Recognition 11976–11986 (2022).  
 [**Pre-train**] Tian, K. et al. Designing BERT for convolutional networks: sparse and hierarchical masked modeling. In Proc. International Conference on Learning Representations (2023)  
-[**implementation**] Wightman, R. PyTorch Image Models. GitHub https://github.com/rwightman/pytorch-image-models (2019).
+[**Implementation**] Wightman, R. PyTorch Image Models. GitHub https://github.com/rwightman/pytorch-image-models (2019).
