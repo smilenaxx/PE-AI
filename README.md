@@ -1,4 +1,4 @@
-<img width="432" height="25" alt="image" src="https://github.com/user-attachments/assets/335ef272-47c8-4116-9880-b15184d2dbf3" /># AI-assisted CTPA interpretation for pulmonary embolism with large-scale multicohort validation and a multi-reader study
+AI-assisted CTPA interpretation for pulmonary embolism with large-scale multicohort validation and a multi-reader study
 Pengxin Yu, et al.
 
 ## Stage 1 - Backbone selection
