@@ -73,6 +73,9 @@ The default settings are defined in `param.txt`. Command-line arguments override
 - `../config/CLS_info_US.json` contains included RadFusion cases, with labels derived from the original RadFusion dataset.
 - `../data/data_RadFusion/` contains example data files and matches the image data path used by the code.
 
+### Code
+To facilitate reproducibility, the provided code is a single-GPU version.
+
 ## Reference
 [**RSPECT**] Colak, E. et al. The RSNA pulmonary embolism CT dataset. Radiol. Artif. Intell. 3, e200254 (2021).  
 [**RadFusion**] Zhou, Y. et al. RadFusion: benchmarking performance and fairness for multimodal pulmonary embolism detection from CT and EHR. Preprint at https://arxiv.org/abs/2111.11665 (2021).  
